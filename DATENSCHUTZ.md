@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU Cam, IRL4YOU Cam Net und IRL4YOU Stream Link
 
-Stand: 20. November 2026
+Stand: 28. November 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto.
 
@@ -10,7 +10,9 @@ Stand: 20. November 2026
 
 **IRL4YOU Cam Net.** Diese Fassung darf das Netz nutzen (WLAN, Mobilfunk, USB-Netz) und sendet Bild und Ton nur an das Ziel, das du selbst einträgst (RTMP-, SRT- oder SRTLA-Server). Dorthin gehen auch die Angaben, die der Server zum Annehmen braucht (zum Beispiel Stream-Key, Stream-ID, Passphrase). An uns oder andere Dritte geht nichts. Was der Server mit Bild und Ton macht, richtet sich nach dessen Betreiber und ist nicht Teil dieser App.
 
-**IRL4YOU Stream Link.** Diese App läuft auf einem zweiten Handy im selben Netz. Sie nimmt die Datenpakete deiner IRL4YOU BOX oder deines Sendehandys entgegen und reicht sie unverändert über das Mobilfunknetz an das Ziel weiter, das im Sendehandy eingetragen ist, und die Antworten zurück. Sie liest, speichert und verändert die Inhalte nicht. Das Passwort für die Anmeldung bleibt auf den Geräten und wird nicht übertragen. An uns oder andere Dritte geht nichts.
+**IRL4YOU Stream Link.** Diese App läuft auf einem zweiten Handy im selben Netz. Sie nimmt die Datenpakete deiner IRL4YOU BOX oder deines Sendehandys entgegen und reicht sie unverändert über das Mobilfunknetz an das Ziel weiter, das im Sendehandy eingetragen ist, und die Antworten zurück. Beim Weiterreichen liest, speichert und verändert sie die Inhalte nicht. Das Passwort für die Anmeldung bleibt auf den Geräten und wird nicht übertragen. An uns oder andere Dritte geht nichts.
+
+**Bildschirm teilen (IRL4YOU Stream Link und IRL4YOU Cam Net).** Auf deinen ausdrücklichen Tipp und nach deiner Bestätigung im Android-Fenster nimmt Stream Link den Bildschirm des zweiten Handys auf (Android-Funktion „Bildschirmaufnahme“, wahlweise nur eine einzelne App) und schickt ihn per WLAN an dein Sendehandy mit IRL4YOU Cam Net, wo er als Bild in deinen Stream eingeblendet wird. Alles, was auf dem aufgenommenen Bildschirm zu sehen ist (bei ganzem Bildschirm auch Benachrichtigungen), kann so im Stream erscheinen. Der Bildschirm wird nicht gespeichert und nicht an uns oder andere Dritte gesendet; er geht nur an das Sendehandy, solange du das Teilen nicht beendest. Android zeigt während der Aufnahme eine eigene Anzeige.
 
 **DJI- und RTMP-Kameras (nur IRL4YOU Cam Net).** Wenn du Kameras als Bildquelle einschaltest, koppelt die App DJI-Kameras per Bluetooth (Berechtigung „Geräte in der Nähe“) und richtet sie ein; dafür geht der Name und das Passwort des WLANs, das du für die Kameras angibst, per Bluetooth an die jeweilige Kamera. Die Kameras senden ihr Bild an einen kleinen Server auf dem Handy im selben WLAN; es verlässt das Netz erst als Sendung an das Ziel, das du selbst einträgst. Die Berechtigung „Standort“ dient nur dazu, den Namen des verbundenen WLANs zu lesen und WLANs in der Nähe aufzulisten; der Standort selbst wird weder gespeichert noch gesendet. Name und Passwort der Kamera-WLANs und die eingetragenen Kameras bleiben nur lokal auf dem Handy.
 
@@ -26,7 +28,7 @@ Stand: 20. November 2026
 
 # Privacy Policy – IRL4YOU Cam, IRL4YOU Cam Net and IRL4YOU Stream Link
 
-Last updated: November 20, 2026
+Last updated: November 28, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account.
 
@@ -36,7 +38,9 @@ Last updated: November 20, 2026
 
 **IRL4YOU Cam Net.** This version may use the network (Wi-Fi, mobile data, USB network) and sends video and audio only to the destination you enter yourself (RTMP, SRT or SRTLA server). The details the server needs to accept the stream (for example stream key, stream ID, passphrase) go there as well. Nothing is sent to us or other third parties. What the server does with video and audio depends on its operator and is not part of this app.
 
-**IRL4YOU Stream Link.** This app runs on a second phone in the same network. It accepts the data packets of your IRL4YOU BOX or your sending phone and passes them on unchanged over the mobile network to the destination set in the sending phone, and the replies back. It does not read, store or change the contents. The password used to sign in stays on the devices and is never transmitted. Nothing is sent to us or other third parties.
+**IRL4YOU Stream Link.** This app runs on a second phone in the same network. It accepts the data packets of your IRL4YOU BOX or your sending phone and passes them on unchanged over the mobile network to the destination set in the sending phone, and the replies back. When passing data on, it does not read, store or change the contents. The password used to sign in stays on the devices and is never transmitted. Nothing is sent to us or other third parties.
+
+**Share screen (IRL4YOU Stream Link and IRL4YOU Cam Net).** Only when you tap and after you confirm in the Android dialog, Stream Link records the screen of the second phone (Android's screen capture, optionally a single app only) and sends it over Wi-Fi to your sending phone running IRL4YOU Cam Net, where it is shown as a picture in your stream. Everything visible on the recorded screen (with the whole screen also notifications) can appear in the stream. The screen is not stored and not sent to us or other third parties; it goes only to the sending phone, until you stop sharing. Android shows its own indicator while recording.
 
 **DJI and RTMP cameras (IRL4YOU Cam Net only).** If you switch cameras on as the picture source, the app pairs DJI cameras over Bluetooth ("nearby devices" permission) and sets them up; for this, the name and password of the Wi-Fi you enter for the cameras are sent over Bluetooth to the respective camera. The cameras send their video to a small server on the phone in the same Wi-Fi; it only leaves that network as the stream to the destination you enter yourself. The "location" permission is only used to read the name of the connected Wi-Fi and to list nearby Wi-Fi networks; the location itself is neither stored nor sent. Name and password of the camera Wi-Fi networks and the cameras you added stay on the phone only.
 

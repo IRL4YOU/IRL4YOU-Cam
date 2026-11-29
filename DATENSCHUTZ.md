@@ -1,16 +1,18 @@
 # Datenschutzerklärung – IRL4YOU Cam, IRL4YOU Cam Net und IRL4YOU Stream Link
 
-Stand: 28. November 2026
+Stand: 29. November 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto.
 
-**Kamera und Mikrofon.** IRL4YOU Cam und IRL4YOU Cam Net nutzen Kamera und Mikrofon des Handys, um Bild und Ton zu übertragen. Es wird nichts auf dem Handy gespeichert und nichts an uns gesendet. IRL4YOU Stream Link nutzt weder Kamera noch Mikrofon.
+**Kamera und Mikrofon.** IRL4YOU Cam und IRL4YOU Cam Net nutzen Kamera und Mikrofon des Handys, um Bild und Ton zu übertragen. Es wird nichts auf dem Handy gespeichert und nichts an uns gesendet. IRL4YOU Stream Link nutzt die Kamera nur, wenn du „Kamera senden“ antippst (siehe unten), und nie das Mikrofon.
 
 **IRL4YOU Cam (einfache Fassung).** Die Übertragung geht ausschließlich über das USB-Kabel an das angeschlossene Gerät (die IRL4YOU BOX). Die App besitzt keine Berechtigung für den Internetzugriff.
 
 **IRL4YOU Cam Net.** Diese Fassung darf das Netz nutzen (WLAN, Mobilfunk, USB-Netz) und sendet Bild und Ton nur an das Ziel, das du selbst einträgst (RTMP-, SRT- oder SRTLA-Server). Dorthin gehen auch die Angaben, die der Server zum Annehmen braucht (zum Beispiel Stream-Key, Stream-ID, Passphrase). An uns oder andere Dritte geht nichts. Was der Server mit Bild und Ton macht, richtet sich nach dessen Betreiber und ist nicht Teil dieser App.
 
 **IRL4YOU Stream Link.** Diese App läuft auf einem zweiten Handy im selben Netz. Sie nimmt die Datenpakete deiner IRL4YOU BOX oder deines Sendehandys entgegen und reicht sie unverändert über das Mobilfunknetz an das Ziel weiter, das im Sendehandy eingetragen ist, und die Antworten zurück. Beim Weiterreichen liest, speichert und verändert sie die Inhalte nicht. Das Passwort für die Anmeldung bleibt auf den Geräten und wird nicht übertragen. An uns oder andere Dritte geht nichts.
+
+**Kamera des zweiten Handys (IRL4YOU Stream Link und IRL4YOU Cam Net).** Nur auf deinen ausdrücklichen Tipp auf „Kamera senden“ und nach deiner Erlaubnis im Android-Fenster nimmt Stream Link die Kamera des zweiten Handys auf (hinten oder vorne, ohne Ton) und schickt das Bild per WLAN an dein Sendehandy mit IRL4YOU Cam Net, wo es als Kamerabild in deinen Stream eingeblendet wird. Das Bild wird nicht gespeichert und nicht an uns oder andere Dritte gesendet; es geht nur an das Sendehandy, solange du die Kamera nicht beendest. Dabei läuft die App als Dienst mit sichtbarer Benachrichtigung. Damit das zweite Handy das Sendehandy findet, meldet sich IRL4YOU Cam Net, solange der Empfang für Kameras läuft, alle paar Sekunden per Rundruf im lokalen WLAN (nur im eigenen Netz, ohne persönliche Daten).
 
 **Bildschirm teilen (IRL4YOU Stream Link und IRL4YOU Cam Net).** Auf deinen ausdrücklichen Tipp und nach deiner Bestätigung im Android-Fenster nimmt Stream Link den Bildschirm des zweiten Handys auf (Android-Funktion „Bildschirmaufnahme“, wahlweise nur eine einzelne App) und schickt ihn per WLAN an dein Sendehandy mit IRL4YOU Cam Net, wo er als Bild in deinen Stream eingeblendet wird. Alles, was auf dem aufgenommenen Bildschirm zu sehen ist (bei ganzem Bildschirm auch Benachrichtigungen), kann so im Stream erscheinen. Der Bildschirm wird nicht gespeichert und nicht an uns oder andere Dritte gesendet; er geht nur an das Sendehandy, solange du das Teilen nicht beendest. Android zeigt während der Aufnahme eine eigene Anzeige.
 
@@ -28,17 +30,19 @@ Stand: 28. November 2026
 
 # Privacy Policy – IRL4YOU Cam, IRL4YOU Cam Net and IRL4YOU Stream Link
 
-Last updated: November 28, 2026
+Last updated: November 29, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account.
 
-**Camera and microphone.** IRL4YOU Cam and IRL4YOU Cam Net use the phone's camera and microphone to transmit video and audio. Nothing is stored on the phone and nothing is sent to us. IRL4YOU Stream Link uses neither camera nor microphone.
+**Camera and microphone.** IRL4YOU Cam and IRL4YOU Cam Net use the phone's camera and microphone to transmit video and audio. Nothing is stored on the phone and nothing is sent to us. IRL4YOU Stream Link uses the camera only when you tap "Send camera" (see below), and never the microphone.
 
 **IRL4YOU Cam (simple version).** Transmission goes only through the USB cable to the connected device (the IRL4YOU BOX). The app has no internet permission.
 
 **IRL4YOU Cam Net.** This version may use the network (Wi-Fi, mobile data, USB network) and sends video and audio only to the destination you enter yourself (RTMP, SRT or SRTLA server). The details the server needs to accept the stream (for example stream key, stream ID, passphrase) go there as well. Nothing is sent to us or other third parties. What the server does with video and audio depends on its operator and is not part of this app.
 
 **IRL4YOU Stream Link.** This app runs on a second phone in the same network. It accepts the data packets of your IRL4YOU BOX or your sending phone and passes them on unchanged over the mobile network to the destination set in the sending phone, and the replies back. When passing data on, it does not read, store or change the contents. The password used to sign in stays on the devices and is never transmitted. Nothing is sent to us or other third parties.
+
+**Camera of the second phone (IRL4YOU Stream Link and IRL4YOU Cam Net).** Only when you tap "Send camera" and after you allow it in the Android dialog, Stream Link records the camera of the second phone (rear or front, without sound) and sends the picture over Wi-Fi to your sending phone running IRL4YOU Cam Net, where it is shown as a camera picture in your stream. The picture is not stored and not sent to us or other third parties; it goes only to the sending phone, until you stop the camera. The app runs as a service with a visible notification while doing so. So that the second phone can find the sending phone, IRL4YOU Cam Net sends a broadcast every few seconds in the local Wi-Fi while the camera receiver is running (own network only, no personal data).
 
 **Share screen (IRL4YOU Stream Link and IRL4YOU Cam Net).** Only when you tap and after you confirm in the Android dialog, Stream Link records the screen of the second phone (Android's screen capture, optionally a single app only) and sends it over Wi-Fi to your sending phone running IRL4YOU Cam Net, where it is shown as a picture in your stream. Everything visible on the recorded screen (with the whole screen also notifications) can appear in the stream. The screen is not stored and not sent to us or other third parties; it goes only to the sending phone, until you stop sharing. Android shows its own indicator while recording.
 

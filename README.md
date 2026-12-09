@@ -14,7 +14,7 @@ Fragen und Rückmeldungen / Questions and feedback: [Discord](https://discord.gg
 
 | | <img src="bilder/logo-cam.png" width="56" alt=""><br>**IRL4YOU USB-Cam** | <img src="bilder/logo-net.png" width="56" alt=""><br>**IRL4YOU Cam** | <img src="bilder/logo-link.png" width="56" alt=""><br>**IRL4YOU Stream Link** |
 |---|---|---|---|
-| Download | [`IRL4YOU-Cam.apk`](https://github.com/IRL4YOU/IRL4YOU-Cam/releases/latest/download/IRL4YOU-Cam.apk) | [`IRL4YOU-Cam-Net.apk`](https://github.com/IRL4YOU/IRL4YOU-Cam/releases/latest/download/IRL4YOU-Cam-Net.apk) | [`IRL4YOU-Stream-Link.apk`](https://github.com/IRL4YOU/IRL4YOU-Cam/releases/latest/download/IRL4YOU-Stream-Link.apk) |
+| Download | [`IRL4YOU-Cam.apk`](https://github.com/IRL4YOU/IRL4YOU-Cam/releases/latest/download/IRL4YOU-Cam.apk) | [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.cam.net) | [`IRL4YOU-Stream-Link.apk`](https://github.com/IRL4YOU/IRL4YOU-Cam/releases/latest/download/IRL4YOU-Stream-Link.apk) |
 | Sendet an / Sends to | IRL4YOU BOX per USB-Kabel / via USB cable | USB-Box und zusätzlich RTMP, RTMPS, SRT, SRTLA / USB box plus RTMP, RTMPS, SRT, SRTLA | reicht den Stream der IRL4YOU BOX oder von IRL4YOU Cam über den eigenen Mobilfunk weiter / passes the stream of the IRL4YOU BOX or of IRL4YOU Cam on over its own mobile network |
 | Bildquelle / Picture source | Handy-Kamera / phone camera | Handy-Kamera oder bis zu vier DJI- und RTMP-Kameras / phone camera or up to four DJI and RTMP cameras | keine / none |
 | Internet-Berechtigung / Internet permission | nein / no | ja / yes | ja / yes |
@@ -26,7 +26,7 @@ All three can be installed side by side (separate app ID) and have separate vers
 **Neu: DJI-Kameras als Bildquelle.** IRL4YOU Cam verbindet sich per Bluetooth mit DJI-Kameras (getestet: Osmo Action 4 und Osmo Action 6), schickt ihnen das WLAN, startet ihren Livestream und nimmt ihn per RTMP direkt auf dem Handy entgegen. Bis zu vier Kameras werden zu einem Bild zusammengesetzt (Hauptbild und kleine Bilder) und per SRT, SRTLA oder RTMP an deinen Server gesendet. Auch andere Kameras, die RTMP senden, lassen sich einbinden. Siehe „DJI-Kameras und andere RTMP-Kameras“.
 **New: DJI cameras as a picture source.** IRL4YOU Cam connects to DJI cameras over Bluetooth (tested: Osmo Action 4 and Osmo Action 6), hands them the Wi-Fi, starts their live stream and receives it over RTMP right on the phone. Up to four cameras are combined into one picture (main picture and small pictures) and sent to your server over SRT, SRTLA or RTMP. Other cameras that send RTMP can be added as well. See "DJI cameras and other RTMP cameras".
 
-**Download:** Die Dateinamen in der Tabelle oben laden direkt die aktuelle Version. Alle drei Dateien und die Änderungen stehen unter [Releases](../../releases/latest) (nur Android) / The file names in the table above download the current version directly. All three files and the changes are under [Releases](../../releases/latest) (Android only)
+**Download:** IRL4YOU Cam gibt es bei [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.cam.net). IRL4YOU USB-Cam und IRL4YOU Stream Link stehen als Dateien unter [Releases](../../releases/latest) (nur Android) / IRL4YOU Cam is on [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.cam.net). IRL4YOU USB-Cam and IRL4YOU Stream Link are files under [Releases](../../releases/latest) (Android only)
 
 Die Beschreibung unten gilt für IRL4YOU Cam; IRL4YOU USB-Cam hat keine Server-Ziele. IRL4YOU Stream Link hat einen eigenen Abschnitt. / The description below covers IRL4YOU Cam; IRL4YOU USB-Cam has no server targets. IRL4YOU Stream Link has its own section.
 
@@ -151,7 +151,7 @@ Die Beschreibung unten gilt für IRL4YOU Cam; IRL4YOU USB-Cam hat keine Server-Z
 
 ### Installation
 
-1. Auf dem Handy die [Releases](../../releases/latest) öffnen und `IRL4YOU-Cam.apk` herunterladen. Für DJI- und RTMP-Kameras sowie zum Senden an Server nimmst du stattdessen `IRL4YOU-Cam-Net.apk`.
+1. IRL4YOU USB-Cam: auf dem Handy die [Releases](../../releases/latest) öffnen und `IRL4YOU-Cam.apk` herunterladen. Für DJI- und RTMP-Kameras sowie zum Senden an Server installierst du stattdessen IRL4YOU Cam aus [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.cam.net).
 2. Die heruntergeladene Datei öffnen. Android fragt, ob Installationen aus dieser Quelle (zum Beispiel dem Browser) erlaubt sind. Einmal erlauben, dann „Installieren“ tippen.
 3. App „IRL4YOU USB-Cam“ starten und die Berechtigungen für Kamera, Mikrofon und Benachrichtigungen erlauben. Die Benachrichtigung braucht Android, damit die App im Hintergrund weitersenden darf. Für DJI-Kameras kommen Bluetooth (Geräte in der Nähe) und Standort dazu; der Standort dient nur dazu, WLAN-Namen zu lesen und zu suchen.
 4. Updates: neue APK herunterladen und einfach über die alte installieren. Einstellungen bleiben erhalten.
@@ -260,7 +260,7 @@ Die Beschreibung unten gilt für IRL4YOU Cam; IRL4YOU USB-Cam hat keine Server-Z
 
 ### Installation
 
-1. On the phone, open the [Releases](../../releases/latest) and download `IRL4YOU-Cam.apk`. For DJI and RTMP cameras and for sending to servers, take `IRL4YOU-Cam-Net.apk` instead.
+1. IRL4YOU USB-Cam: on the phone, open the [Releases](../../releases/latest) and download `IRL4YOU-Cam.apk`. For DJI and RTMP cameras and for sending to servers, install IRL4YOU Cam from [Google Play](https://play.google.com/store/apps/details?id=de.irl4you.cam.net) instead.
 2. Open the downloaded file. Android asks whether installs from this source (for example the browser) are allowed. Allow it once, then tap "Install".
 3. Start the app "IRL4YOU USB-Cam" and allow the permissions for camera, microphone and notifications. Android needs the notification so the app may keep sending in the background. For DJI cameras, Bluetooth (nearby devices) and location are added; location is only used to read and search Wi-Fi names.
 4. Updates: download the new APK and install it over the old one. Settings are kept.

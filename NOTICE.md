@@ -2,31 +2,31 @@
 
 ## Deutsch
 
-Die DJI-Bluetooth-Steuerung in IRL4YOU Cam Net (Nachrichtenformat, Ablauf) folgt diesen Projekten unter MIT-Lizenz: Moblin (https://github.com/eerimoq/moblin, Erik Moqvist), node-osmo (https://github.com/datagutt/node-osmo, Thomas Lekanger), IRL4YOU BOX (https://github.com/IRL4YOU/IRL4YOU-BOX). DJI dokumentiert das Protokoll nicht; die Apps stehen in keiner Verbindung zu DJI, „DJI“ und „Osmo“ sind Marken ihrer Inhaber.
+Die DJI-Bluetooth-Steuerung in IRL4YOU Cam (Nachrichtenformat, Ablauf) folgt diesen Projekten unter MIT-Lizenz: Moblin (https://github.com/eerimoq/moblin, Erik Moqvist), node-osmo (https://github.com/datagutt/node-osmo, Thomas Lekanger), IRL4YOU BOX (https://github.com/IRL4YOU/IRL4YOU-BOX). DJI dokumentiert das Protokoll nicht; die Apps stehen in keiner Verbindung zu DJI, „DJI“ und „Osmo“ sind Marken ihrer Inhaber.
 
 Mehrere Netze bündeln (SRTLA, Datenratenregelung): Das Protokoll stammt von rationalsa (BELABOX, https://github.com/BELABOX/srtla, AGPL-3.0). Aus diesem Projekt ist kein Code enthalten; SRTLA und SRT sind selbst in Kotlin geschrieben. Aufbau und Zahlenwerte der Netzverteilung und der Regelung folgen Moblin von Erik Moqvist (MIT, Lizenztext unten), ohne Quelltext zu übernehmen.
 
 Alle Apps enthalten die Kotlin-Standardbibliothek (© JetBrains s.r.o. und Mitwirkende) unter Apache License 2.0 (Text unten).
 
-IRL4YOU Cam Net enthält die Schrift Comic Neue Bold (© 2014 The Comic Neue Project Authors) im Graphen, SIL Open Font License 1.1 (Text unten).
+IRL4YOU Cam enthält die Schrift Comic Neue Bold (© 2014 The Comic Neue Project Authors) im Graphen, SIL Open Font License 1.1 (Text unten).
 
 Stream Link und das Protokoll zwischen Sendehandy und Hilfshandy sind eigene Entwicklung.
 
-Diese Hinweise stehen auch in den Apps (IRL4YOU Cam und IRL4YOU Stream Link: Zeile „Version … · Hinweise“ oben; IRL4YOU Cam Net zusätzlich auf der Seite „DJI- & RTMP-Kameras“, ganz unten).
+Diese Hinweise stehen auch in den Apps (IRL4YOU USB-Cam und IRL4YOU Stream Link: Zeile „Version … · Hinweise“ oben; IRL4YOU Cam zusätzlich auf der Seite „DJI- & RTMP-Kameras“, ganz unten).
 
 ## English
 
-The DJI Bluetooth control in IRL4YOU Cam Net (message format, sequence) follows these projects under the MIT licence: Moblin (https://github.com/eerimoq/moblin, Erik Moqvist), node-osmo (https://github.com/datagutt/node-osmo, Thomas Lekanger), IRL4YOU BOX (https://github.com/IRL4YOU/IRL4YOU-BOX). DJI does not document the protocol; the apps are not affiliated with DJI, "DJI" and "Osmo" are trademarks of their owners.
+The DJI Bluetooth control in IRL4YOU Cam (message format, sequence) follows these projects under the MIT licence: Moblin (https://github.com/eerimoq/moblin, Erik Moqvist), node-osmo (https://github.com/datagutt/node-osmo, Thomas Lekanger), IRL4YOU BOX (https://github.com/IRL4YOU/IRL4YOU-BOX). DJI does not document the protocol; the apps are not affiliated with DJI, "DJI" and "Osmo" are trademarks of their owners.
 
 Bonding several networks (SRTLA, data-rate control): the protocol is by rationalsa (BELABOX, https://github.com/BELABOX/srtla, AGPL-3.0). No code from that project is included; SRTLA and SRT are written in Kotlin. Structure and numeric values of the network distribution and the control follow Moblin by Erik Moqvist (MIT, licence text below), without taking any source text.
 
 All apps contain the Kotlin standard library (© JetBrains s.r.o. and contributors) under the Apache License 2.0 (text below).
 
-IRL4YOU Cam Net contains the font Comic Neue Bold (© 2014 The Comic Neue Project Authors) in the graph, SIL Open Font License 1.1 (text below).
+IRL4YOU Cam contains the font Comic Neue Bold (© 2014 The Comic Neue Project Authors) in the graph, SIL Open Font License 1.1 (text below).
 
 Stream Link and the protocol between sending phone and helper phone are our own development.
 
-These notices are also shown in the apps (IRL4YOU Cam and IRL4YOU Stream Link: line "Version … · Notices" at the top; IRL4YOU Cam Net also on the page "DJI & RTMP cameras", at the bottom).
+These notices are also shown in the apps (IRL4YOU USB-Cam and IRL4YOU Stream Link: line "Version … · Notices" at the top; IRL4YOU Cam also on the page "DJI & RTMP cameras", at the bottom).
 
 ---
 

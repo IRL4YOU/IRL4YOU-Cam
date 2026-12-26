@@ -1,6 +1,6 @@
 # Datenschutzerklärung – IRL4YOU USB-Cam, IRL4YOU Cam und IRL4YOU Stream Link
 
-Stand: 22. Dezember 2026
+Stand: 26. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto.
 
@@ -24,6 +24,8 @@ Stand: 22. Dezember 2026
 
 **Controllersteuerung (IRL4YOU Cam, optional, standardmäßig aus).** Die Tasten eines Controllers wertet die App nur auf dem Handy aus. Befehle der Chat-App empfängt sie nur, wenn du das einschaltest, vom selben Handy oder im eigenen WLAN bzw. Hotspot. Nichts davon geht an uns.
 
+**Overlay (IRL4YOU Cam, optional).** Wenn du unter „Overlay“ eine Browserquelle einträgst, lädt die App diese Seite direkt bei dem Anbieter, den du gewählt hast (zum Beispiel StreamElements). Dieser Anbieter erfährt dabei wie bei jedem Webseitenaufruf unter anderem deine IP-Adresse. Der Link wird nur auf deinem Handy gespeichert.
+
 **Einstellungen.** Deine Auswahl (zum Beispiel Codec, Bildrate, Bitrate) und in IRL4YOU Cam deine gespeicherten Verbindungen (Name, Adresse, Key, Passphrase) bleiben nur lokal auf dem Handy gespeichert und verlassen es nicht, außer zum Verbinden mit dem von dir gewählten Server. Erstellst du eine Sicherungsdatei, enthält sie auch deine Verbindungen, Kameras, Kamera-WLANs samt Passwörtern und Szenen, verschlüsselt mit deinem Passwort. Die Datei speicherst du an einem Ort deiner Wahl.
 
 **Hintergrundbetrieb.** Während der Übertragung läuft die App als Dienst mit sichtbarer Benachrichtigung, damit sie bei ausgeschaltetem Display weiter sendet. Bei eingeschalteten DJI-/RTMP-Kameras hält ein Dienst mit Benachrichtigung auch ohne Übertragung die Verbindung zu den Kameras.
@@ -36,7 +38,7 @@ Stand: 22. Dezember 2026
 
 # Privacy Policy – IRL4YOU USB-Cam, IRL4YOU Cam and IRL4YOU Stream Link
 
-Last updated: December 22, 2026
+Last updated: December 26, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account.
 
@@ -59,6 +61,8 @@ Last updated: December 22, 2026
 **Battery warning in chat (IRL4YOU Cam, optional, off by default).** If you turn it on and enter the code from IRL4YOU TTS-Chat, the app sends the battery level of the connected DJI cameras (camera number and model, percentage, charging yes/no) unencrypted into your local network (Wi-Fi or hotspot) every few seconds. The code itself is not transmitted; it only marks the message as yours. The data does not go to us and is not stored. The chat app can use it to post a warning in your Twitch chat. In the same way, the app also sends bitrate and connection delay (RTT) during the stream, only into your local network, not to the internet; they are not stored. If you turn on “Battery of the camera phone” (menu “Chat app”), the app also sends the battery level of this phone (phone model, percentage, charging yes/no) in the same way.
 
 **Controller control (IRL4YOU Cam, optional, off by default).** The app evaluates the key presses of a controller only on the phone. It receives commands from the chat app only if you turn that on, from the same phone or on your own Wi-Fi or hotspot. None of this is sent to us.
+
+**Overlay (IRL4YOU Cam, optional).** If you enter a browser source under “Overlay”, the app loads that page directly from the provider you chose (for example StreamElements). As with any website visit, this provider learns, among other things, your IP address. The link is stored on your phone only.
 
 **Settings.** Your choices (for example codec, frame rate, bitrate) and, in IRL4YOU Cam, your saved connections (name, address, key, passphrase) are stored locally on the phone only and do not leave it, except to connect to the server you chose. If you create a backup file, it also contains your connections, cameras, camera Wi-Fi networks including passwords, and scenes, encrypted with your password. You save the file in a location of your choice.
 

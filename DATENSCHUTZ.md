@@ -1,10 +1,10 @@
 # Datenschutzerklärung – IRL4YOU USB-Cam, IRL4YOU Cam und IRL4YOU Stream Link
 
-Stand: 26. Dezember 2026
+Stand: 27. Dezember 2026
 
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto.
 
-**Kamera und Mikrofon.** IRL4YOU USB-Cam und IRL4YOU Cam nutzen Kamera und Mikrofon des Handys, um Bild und Ton zu übertragen. Es wird nichts auf dem Handy gespeichert und nichts an uns gesendet. IRL4YOU Stream Link nutzt die Kamera nur, wenn du „Kamera senden“ antippst (siehe unten), und nie das Mikrofon.
+**Kamera und Mikrofon.** IRL4YOU USB-Cam und IRL4YOU Cam nutzen Kamera und Mikrofon des Handys, um Bild und Ton zu übertragen. Bild und Ton werden nicht auf dem Handy gespeichert (Ausnahme: die Funktion !foto, siehe unten) und nicht an uns gesendet. IRL4YOU Stream Link nutzt die Kamera nur, wenn du „Kamera senden“ antippst (siehe unten), und nie das Mikrofon.
 
 **IRL4YOU USB-Cam (einfache Fassung).** Die Übertragung geht ausschließlich über das USB-Kabel an das angeschlossene Gerät (die IRL4YOU BOX). Die App besitzt keine Berechtigung für den Internetzugriff.
 
@@ -24,6 +24,8 @@ Stand: 26. Dezember 2026
 
 **Controllersteuerung (IRL4YOU Cam, optional, standardmäßig aus).** Die Tasten eines Controllers wertet die App nur auf dem Handy aus. Befehle der Chat-App empfängt sie nur, wenn du das einschaltest, vom selben Handy oder im eigenen WLAN bzw. Hotspot. Nichts davon geht an uns.
 
+**Foto aus dem Chat (IRL4YOU Cam, optional, standardmäßig aus).** Wenn du „!foto“ unter „Bild & Ton“ einschaltest und deinen Twitch-Kanal einträgst, liest die App während der Sendung den Chat dieses Kanals mit, ohne Anmeldung und ohne selbst etwas hineinzuschreiben. Dafür verbindet sie sich verschlüsselt mit Twitch, das dabei unter anderem deine IP-Adresse erfährt. Schreibt jemand !foto, speichert die App das aktuelle Kamerabild auf deinem Handy unter Bilder/IRL4YOU. Die Namen der Zuschauer bleiben nur kurz im Arbeitsspeicher (für die Wartezeit zwischen zwei Fotos). Nichts davon geht an uns.
+
 **Overlay (IRL4YOU Cam, optional).** Wenn du unter „Overlay“ eine Browserquelle einträgst, lädt die App diese Seite direkt bei dem Anbieter, den du gewählt hast (zum Beispiel StreamElements). Dieser Anbieter erfährt dabei wie bei jedem Webseitenaufruf unter anderem deine IP-Adresse. Der Link wird nur auf deinem Handy gespeichert.
 
 **Einstellungen.** Deine Auswahl (zum Beispiel Codec, Bildrate, Bitrate) und in IRL4YOU Cam deine gespeicherten Verbindungen (Name, Adresse, Key, Passphrase) bleiben nur lokal auf dem Handy gespeichert und verlassen es nicht, außer zum Verbinden mit dem von dir gewählten Server. Erstellst du eine Sicherungsdatei, enthält sie auch deine Verbindungen, Kameras, Kamera-WLANs samt Passwörtern und Szenen, verschlüsselt mit deinem Passwort. Die Datei speicherst du an einem Ort deiner Wahl.
@@ -38,11 +40,11 @@ Stand: 26. Dezember 2026
 
 # Privacy Policy – IRL4YOU USB-Cam, IRL4YOU Cam and IRL4YOU Stream Link
 
-Last updated: December 26, 2026
+Last updated: December 27, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account.
 
-**Camera and microphone.** IRL4YOU USB-Cam and IRL4YOU Cam use the phone's camera and microphone to transmit video and audio. Nothing is stored on the phone and nothing is sent to us. IRL4YOU Stream Link uses the camera only when you tap "Send camera" (see below), and never the microphone.
+**Camera and microphone.** IRL4YOU USB-Cam and IRL4YOU Cam use the phone's camera and microphone to transmit video and audio. Video and audio are not stored on the phone (exception: the !foto feature, see below) and not sent to us. IRL4YOU Stream Link uses the camera only when you tap "Send camera" (see below), and never the microphone.
 
 **IRL4YOU USB-Cam (simple version).** Transmission goes only through the USB cable to the connected device (the IRL4YOU BOX). The app has no internet permission.
 
@@ -61,6 +63,8 @@ Last updated: December 26, 2026
 **Battery warning in chat (IRL4YOU Cam, optional, off by default).** If you turn it on and enter the code from IRL4YOU TTS-Chat, the app sends the battery level of the connected DJI cameras (camera number and model, percentage, charging yes/no) unencrypted into your local network (Wi-Fi or hotspot) every few seconds. The code itself is not transmitted; it only marks the message as yours. The data does not go to us and is not stored. The chat app can use it to post a warning in your Twitch chat. In the same way, the app also sends bitrate and connection delay (RTT) during the stream, only into your local network, not to the internet; they are not stored. If you turn on “Battery of the camera phone” (menu “Chat app”), the app also sends the battery level of this phone (phone model, percentage, charging yes/no) in the same way.
 
 **Controller control (IRL4YOU Cam, optional, off by default).** The app evaluates the key presses of a controller only on the phone. It receives commands from the chat app only if you turn that on, from the same phone or on your own Wi-Fi or hotspot. None of this is sent to us.
+
+**Photo from chat (IRL4YOU Cam, optional, off by default).** If you turn on “!foto” under “Picture & sound” and enter your Twitch channel, the app reads that channel’s chat while you stream, without signing in and without writing anything. For this it connects to Twitch over an encrypted connection; Twitch learns, among other things, your IP address. When someone writes !foto, the app saves the current camera picture on your phone under Pictures/IRL4YOU. Viewer names are only kept briefly in memory (for the waiting time between two photos). None of this is sent to us.
 
 **Overlay (IRL4YOU Cam, optional).** If you enter a browser source under “Overlay”, the app loads that page directly from the provider you chose (for example StreamElements). As with any website visit, this provider learns, among other things, your IP address. The link is stored on your phone only.
 

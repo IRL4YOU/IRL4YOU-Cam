@@ -44,7 +44,7 @@ Last updated: December 27, 2026
 
 **In short:** we do not collect, store or share any data. There are no ads, no analytics or crash reporting services, and no account.
 
-**Camera and microphone.** IRL4YOU USB-Cam and IRL4YOU Cam use the phone's camera and microphone to transmit video and audio. Video and audio are not stored on the phone (exception: the !foto feature, see below) and not sent to us. IRL4YOU Stream Link uses the camera only when you tap "Send camera" (see below), and never the microphone.
+**Camera and microphone.** IRL4YOU USB-Cam and IRL4YOU Cam use the phone's camera and microphone to transmit video and audio. Video and audio are not stored on the phone (exception: the !photo feature, see below) and not sent to us. IRL4YOU Stream Link uses the camera only when you tap "Send camera" (see below), and never the microphone.
 
 **IRL4YOU USB-Cam (simple version).** Transmission goes only through the USB cable to the connected device (the IRL4YOU BOX). The app has no internet permission.
 
@@ -64,7 +64,7 @@ Last updated: December 27, 2026
 
 **Controller control (IRL4YOU Cam, optional, off by default).** The app evaluates the key presses of a controller only on the phone. It receives commands from the chat app only if you turn that on, from the same phone or on your own Wi-Fi or hotspot. None of this is sent to us.
 
-**Photo from chat (IRL4YOU Cam, optional, off by default).** If you turn on “!foto” under “Picture & sound” and enter your Twitch channel, the app reads that channel’s chat while you stream, without signing in and without writing anything. For this it connects to Twitch over an encrypted connection; Twitch learns, among other things, your IP address. When someone writes !foto, the app saves the current camera picture on your phone under Pictures/IRL4YOU. Viewer names are only kept briefly in memory (for the waiting time between two photos). None of this is sent to us.
+**Photo from chat (IRL4YOU Cam, optional, off by default).** If you turn on the “!photo” feature (chat command !photo or !foto) under “Picture & sound” and enter your Twitch channel, the app reads that channel’s chat while you stream, without signing in and without writing anything. For this it connects to Twitch over an encrypted connection; Twitch learns, among other things, your IP address. When someone writes !photo (or !foto), the app saves the current camera picture on your phone under Pictures/IRL4YOU. Viewer names are only kept briefly in memory (for the waiting time between two photos). None of this is sent to us.
 
 **Overlay (IRL4YOU Cam, optional).** If you enter a browser source under “Overlay”, the app loads that page directly from the provider you chose (for example StreamElements). As with any website visit, this provider learns, among other things, your IP address. The link is stored on your phone only.
 

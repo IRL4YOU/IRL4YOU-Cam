@@ -2,6 +2,8 @@
 
 Stand: 27. Dezember 2026
 
+Google Play: [IRL4YOU Cam](https://play.google.com/store/apps/details?id=de.irl4you.cam.net) · [IRL4YOU Stream Link](https://play.google.com/store/apps/details?id=de.irl4you.streamlink)
+
 **Kurz gesagt:** Wir sammeln, speichern und teilen keine Daten. Es gibt keine Werbung, keine Analyse- und keine Absturzdienste, kein Konto.
 
 **Kamera und Mikrofon.** IRL4YOU USB-Cam und IRL4YOU Cam nutzen Kamera und Mikrofon des Handys, um Bild und Ton zu übertragen. Bild und Ton werden nicht auf dem Handy gespeichert (Ausnahme: die Funktion !foto, siehe unten) und nicht an uns gesendet. IRL4YOU Stream Link nutzt die Kamera nur, wenn du „Kamera senden“ antippst (siehe unten), und nie das Mikrofon.
